@@ -76,7 +76,7 @@ The application consists of three main components:
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/slimskhab/cybersecurity.git
 cd cybersecurity
 
 # Start all services (db, backend, frontend)
